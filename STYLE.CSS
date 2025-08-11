@@ -1,0 +1,84 @@
+.pig-face {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 50px auto;
+}
+
+.head {
+  background: pink;
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  animation: bounce 2s infinite;
+}
+
+.ears .ear {
+  width: 50px;
+  height: 50px;
+  background: pink;
+  border-radius: 50%;
+  position: absolute;
+  top: -25px;
+}
+
+.ear.left {
+  left: 10px;
+  transform: rotate(-20deg);
+}
+
+.ear.right {
+  right: 10px;
+  transform: rotate(20deg);
+}
+
+.eyes .eye {
+  width: 20px;
+  height: 20px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 60px;
+}
+
+.eye.left {
+  left: 50px;
+}
+
+.eye.right {
+  right: 50px;
+}
+
+.snout {
+  width: 80px;
+  height: 50px;
+  background: #f88;
+  border-radius: 25px;
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nostril {
+  width: 10px;
+  height: 10px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 20px;
+}
+
+.nostril.left {
+  left: 20px;
+}
+
+.nostril.right {
+  right: 20px;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
